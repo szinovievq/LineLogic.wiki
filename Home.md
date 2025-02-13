@@ -1,7 +1,7 @@
 # Проект по дисциплине Технологии и методы программирования 
 ## Участники
 ### [Смирнов Андрей](https://github.com/tomwizard1522)
-### Конев Владимир
+### [Конев Владимир](https://github.com/Kambucha-scientist)
 ### [Шульгин Владислав](https://github.com/Tavvex)
 ### [Зиновьев Сергей](https://github.com/Zinoviev-QWcode)
 ## Документация
