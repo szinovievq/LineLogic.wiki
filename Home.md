@@ -8,6 +8,7 @@
 ### UseCase диаграмма
 ![](https://raw.githubusercontent.com/Zinoviev-QWcode/LineLogic/refs/heads/documents/IMG_20250228_121615_496.jpg)
 ### Диаграмма классов сервер
+![](https://raw.githubusercontent.com/Zinoviev-QWcode/LineLogic/refs/heads/documents/IMG_20250228_121625_492.png)
 ### Диаграмма классов клиент
 ### Диаграмма прецедентов и использования
 ## Ход работы 
