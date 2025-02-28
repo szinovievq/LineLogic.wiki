@@ -6,7 +6,7 @@
 ### [Зиновьев Сергей](https://github.com/Zinoviev-QWcode)
 ## Документация
 ### UseCase диаграмма
-![](IMG_20250228_121615_496.jpg)
+![](https://raw.githubusercontent.com/Zinoviev-QWcode/LineLogic/refs/heads/documents/IMG_20250228_121615_496.jpg)
 ### Диаграмма классов сервер
 ### Диаграмма классов клиент
 ### Диаграмма прецедентов и использования
