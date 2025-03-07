@@ -8,7 +8,7 @@
 ### UseCase диаграмма
 ![](https://raw.githubusercontent.com/Zinoviev-QWcode/LineLogic/refs/heads/documents/IMG_20250228_121615_496.jpg)
 ### Диаграмма классов сервер
-![](https://raw.githubusercontent.com/Zinoviev-QWcode/LineLogic/refs/heads/documents/IMG_20250228_121625_492.png)
+![](https://raw.githubusercontent.com/Zinoviev-QWcode/LineLogic/refs/heads/documents/IMG_20250307_212259_948.png)
 ### Диаграмма классов клиент
 ### Диаграмма прецедентов и использования
 ## Ход работы 
@@ -16,6 +16,6 @@
 1. Зиновьев Сергей - структура Git, Wiki
 ### 16.02 - 22.02
 1. Шульгин Владислав - сервер
-### 23.02 - 1.03
-1. Смирнов Андрей - UseCase, диаграмма классов
+### 23.02 - 8.03
+1. Смирнов Андрей - UseCase, диаграмма классов, Docker
 
